@@ -1,0 +1,16 @@
+{
+  "name": "movie-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.26.0",
+    "@fastify/cors": "^9.0.0",
+    "sqlite3": "^5.1.7",
+    "dotenv": "^16.4.5",
+    "openai": "^4.28.0"
+  }
+}
